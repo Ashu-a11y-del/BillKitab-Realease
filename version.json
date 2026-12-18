@@ -1,38 +1,38 @@
 {
-  "version": "1.2.5",
-  "build": 20261218,
+  "version": "1.2.6",
+  "build": 20261219,
   "release_date": "2026-12-18",
-  "release_notes": "BillKitab ERP v1.2.5 - The auto-update check that works on every network",
+  "release_notes": "BillKitab ERP v1.2.6 - The import that fills the forms, not only the lists",
   "channel": "stable",
   "minimum_python": "3.11",
   "github_repo": "Ashu-a11y-del/BillKitab-Realease",
   "update_url": "https://github.com/Ashu-a11y-del/BillKitab-Realease/releases/latest",
-  "release_tag": "v1.2.5",
-  "download_url": "https://github.com/Ashu-a11y-del/BillKitab-Realease/releases/download/v1.2.5/BillKitab-Update-v1.2.5.zip",
-  "checksum": "3a5566f57aff5253b3b75776db5a07425d67915c0ec6eab7b70dcca740da9d54",
+  "release_tag": "v1.2.6",
+  "download_url": "https://github.com/Ashu-a11y-del/BillKitab-Realease/releases/download/v1.2.6/BillKitab-Update-v1.2.6.zip",
+  "checksum": "5ed458867a12b5a92164a0ef8e11292d34e7ca2d9ea56b6e3743105143f81e2b",
   "min_build": 20260926,
   "mandatory": false,
   "migrations": [
     "2026-12-16_company_profile_fields"
   ],
   "whats_new": [
-    "The update check now works on the networks it used to give up on: it uses the proxy of your network (the one your browser uses), it gets through a broken IPv6 connection, and it asks the CDN mirrors when GitHub is busy",
-    "The update package itself is fetched from every address the server has - one dead address used to block the whole download",
-    "When the update server really cannot be reached, the app now says what the problem is - a proxy, a blocked address, a certificate, a busy server or a slow connection - instead of always blaming your internet connection",
-    "The update offer stays alive: the app remembers the last successful check, so a new version is still shown while the network is down and the download starts as soon as the connection is back",
-    "New in Settings - Auto Update: the button 'Open the release page' - the installer can always be fetched in the browser when the network blocks the app itself"
+    "The import now fills the forms: an imported invoice line finds its product (and creates it when your books do not have it yet), so the item, the unit and the rates show up in the invoice instead of an empty row",
+    "The Busy account ledger keeps the whole form: the line items, the quantity, the rate and the tax of every voucher are read from the narration, and the address and the mobile of the party are kept when the export carries them",
+    "The import creates the units and the categories your file names - the dropdowns of the product form are no longer empty",
+    "Blank templates in the layout of your software: Vyapar (CSV), Busy (CSV) and Tally (XML) - fill one in and import it",
+    "The import report says what landed where: '12 parties, 3 vendors, 5 products, 7 invoices, 15 line items'",
+    "The Vyapar backup import now also reads the purchase bills"
   ],
   "changelog": [
-    "v1.2.5 release",
-    "Fix: the update check uses the proxy of the system - the browser could reach GitHub while the app could not, and the app told the user their internet was broken",
-    "Fix: the update check connects over IPv4 when the IPv6 route of the network is broken - the connection used to hang until the timeout",
-    "Fix: every address of the server is tried - one unreachable address (GitHub publishes several) blocked the check and the download for minutes",
-    "Fix: the update check asks the CDN mirrors (cdn.jsdelivr.net, raw.githubusercontent.com) when the GitHub API is throttled or blocked - 60 calls per hour and per IP address were the reason for many failures",
-    "Fix: the timeout is 20 seconds and the request is retried, so a slow mobile link no longer fails the check",
-    "Fix: the error message says what actually went wrong (proxy, DNS, certificate, throttling, timeout) instead of 'please check your internet connection'",
-    "Fix: the update package is downloaded through the proxy as well",
-    "Feature: the last successful check is remembered, so the update offer stays visible while the network is down",
-    "Feature: 'Open the release page' in Settings - Auto Update - the manual way out when the network blocks the app",
-    "Feature: a diagnostic probe (tools/update_probe.dart) that shows exactly where the connection stops on a user's machine"
+    "v1.2.6 release",
+    "Fix: an imported invoice line had no product - the line showed the name in the list and an empty item in the form, and the stock did not move",
+    "Fix: the Busy account ledger wrote the header only - the line items, the quantity, the rate and the tax of the narration are read now",
+    "Fix: the party of a Busy ledger keeps its address, its mobile and its GSTIN when the export carries them",
+    "Feature: the import creates the product, the unit and the category a file names when the books do not have them",
+    "Feature: blank import templates in the Vyapar, Busy and Tally layouts",
+    "Feature: the import report names every category that was imported",
+    "Feature: the Vyapar backup import reads the purchase bills too",
+    "Fix: a supplier export is recognised by its bank columns - it was imported as a customer",
+    "Fix: the header spellings of the third party exports are matched more forgivingly ('Dr/Cr', 'Balance Type (Debit/Credit)', 'HSN/SAC')"
   ]
 }
