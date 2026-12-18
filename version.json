@@ -1,0 +1,46 @@
+{
+  "version": "1.2.3",
+  "build": 20261217,
+  "release_date": "2026-12-17",
+  "release_notes": "BillKitab ERP v1.2.3 - Product variants, batch/serial/expiry tracking, the reworked GST returns, the stock ledger and WhatsApp everywhere",
+  "channel": "stable",
+  "minimum_python": "3.11",
+  "github_repo": "Ashu-a11y-del/BillKitab-Realease",
+  "update_url": "https://github.com/Ashu-a11y-del/BillKitab-Realease/releases/latest",
+  "release_tag": "v1.2.3",
+  "download_url": "https://github.com/Ashu-a11y-del/BillKitab-Realease/releases/download/v1.2.3/BillKitab-Update-v1.2.3.zip",
+  "checksum": "867cd96c579ccf6b7a11694d8966012fe65483f9f3ef92320b52a4591737d90f",
+  "min_build": 20260926,
+  "mandatory": false,
+  "migrations": [
+    "2026-12-16_company_profile_fields"
+  ],
+  "whats_new": [
+    "The product form has a new 'Variants & Barcode' tab - size, weight, colour or pack, each variant with its own price and barcode",
+    "Batch, serial and expiry tracking on the sale and purchase lines (for the products that track them) - selling reduces the batch quantity and marks the serial as sold",
+    "The Batches & Serials register lists every batch and serial with search, the In Stock / Expiring in 30 days / Expired filters and a full export",
+    "The Stock Summary opens the stock ledger of the product you click - every movement and the running balance - and the stock figures now come from that ledger everywhere",
+    "The Inventory screen opens with Total Products, Stock Value, Low Stock, Out of Stock and Expiring Soon",
+    "The GST returns are reworked: GSTR-1 with B2B, B2C Large, B2C Small, HSN and Totals (portal JSON, CSV, Excel, PDF), GSTR-3B with its sections and GSTR-9 with Summary, Outward, Inward and ITC/Payable",
+    "The purchase entry takes the vendor invoice number and date, the E-Way Bill, TDS for TDS vendors and the ITC flag - so the purchase GST reaches GSTR-3B and GSTR-9",
+    "The party and vendor ledgers show the opening balance, the running Dr/Cr rows and the closing balance, and export to CSV, Excel or PDF, print or WhatsApp",
+    "Invoices, purchase bills, ledgers, reports and GST returns can be sent on WhatsApp - and WhatsApp now opens inside the app with a QR sign-in",
+    "Every report has one toolbar: Export CSV, Export Excel, Print, WhatsApp and Refresh, with the date presets (Today, 7/30 Days, This Month/FY)",
+    "The CSV exports carry a UTF-8 BOM now, so the rupee sign and Devanagari open correctly in Excel",
+    "The notifications stack instead of overwriting each other"
+  ],
+  "changelog": [
+    "v1.2.3 release",
+    "Feature: product variants with their own price, barcode and stock (the Variants & Barcode tab)",
+    "Feature: batch, serial and expiry tracking on the sale and purchase lines, with the Batches & Serials register and its filters",
+    "Feature: the stock summary drills down into the stock ledger, and every stock figure comes from the ledger now",
+    "Feature: the inventory dashboard with the products, stock value, low stock, out of stock and expiring soon figures",
+    "Feature: GSTR-1 (B2B, B2C large and small, HSN, totals), GSTR-3B and GSTR-9 reworked, with the portal JSON and the CSV/Excel/PDF export",
+    "Feature: the purchase entry carries the vendor invoice number and date, the E-Way Bill, the TDS and the ITC flag",
+    "Feature: the party and vendor ledgers with the opening and closing balance, the date filter and the CSV/Excel/PDF, print and WhatsApp actions",
+    "Feature: WhatsApp sharing for invoices, purchase bills, ledgers, reports and GST returns, and the embedded WhatsApp Web with the QR sign-in",
+    "Feature: one report toolbar (Export CSV, Export Excel, Print, WhatsApp, Refresh) with the date presets",
+    "Fix: the CSV exports get a UTF-8 BOM, so the rupee sign and Devanagari open correctly in Excel",
+    "Fix: the toasts stack instead of overwriting each other"
+  ]
+}
